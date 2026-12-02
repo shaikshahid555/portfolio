@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="nl-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a13" />
+      <stop offset="50%" stop-color="#0d1424" />
+      <stop offset="100%" stop-color="#070a13" />
+    </linearGradient>
+    <linearGradient id="nl-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <filter id="nl-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="32" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" fill="url(#nl-bg)" />
+  <circle cx="200" cy="140" r="160" fill="#3b82f6" opacity="0.16" filter="url(#nl-blur)" />
+  <circle cx="600" cy="340" r="170" fill="#10b981" opacity="0.14" filter="url(#nl-blur)" />
+
+  <g opacity="0.06" stroke="#ffffff" stroke-width="1">
+    <path d="M0 80 H800 M0 160 H800 M0 240 H800 M0 320 H800 M0 400 H800" />
+    <path d="M80 0 V480 M160 0 V480 M240 0 V480 M320 0 V480 M400 0 V480 M480 0 V480 M560 0 V480 M640 0 V480 M720 0 V480" />
+  </g>
+
+  <g transform="translate(55, 38)">
+    <rect width="690" height="404" rx="16" fill="#0d1322" stroke="#1e293b" stroke-width="1.5" />
+
+    <rect width="690" height="44" rx="16" fill="#121829" />
+    <rect x="20" y="10" width="24" height="24" rx="7" fill="url(#nl-grad)" />
+    <text x="32" y="26" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">NL</text>
+    <text x="54" y="27" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800">NER-LINK <tspan fill="#10b981">AI</tspan></text>
+    <rect x="520" y="12" width="150" height="20" rx="6" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="0.8" />
+    <text x="595" y="25" fill="#34d399" font-family="monospace" font-size="10" font-weight="600" text-anchor="middle">SIH260002 • NE India</text>
+
+    <g transform="translate(20, 62)">
+      <rect width="380" height="320" rx="12" fill="#090e1a" stroke="#1e293b" stroke-width="1" />
+      <text x="16" y="24" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10" font-weight="700">LEAFLET CORRIDOR INTELLIGENCE MAP</text>
+
+      <path d="M35 230 Q100 170 165 180 T290 120 T355 95" fill="none" stroke="#10b981" stroke-width="2.5" />
+      <path d="M90 130 Q150 210 220 230 T335 245" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="5 3" />
+      <path d="M165 180 L235 190 L290 120" fill="none" stroke="#f59e0b" stroke-width="2" />
+
+      <circle cx="95" cy="182" r="9" fill="rgba(16,185,129,0.25)" stroke="#10b981" stroke-width="2" />
+      <text x="95" y="205" fill="#d1fae5" font-family="monospace" font-size="9.5" text-anchor="middle">Guwahati</text>
+
+      <circle cx="165" cy="180" r="7" fill="rgba(59,130,246,0.25)" stroke="#3b82f6" stroke-width="2" />
+      <text x="165" y="165" fill="#bfdbfe" font-family="monospace" font-size="9.5" text-anchor="middle">Shillong</text>
+
+      <circle cx="290" cy="120" r="8" fill="rgba(16,185,129,0.25)" stroke="#10b981" stroke-width="2" />
+      <text x="290" y="104" fill="#d1fae5" font-family="monospace" font-size="9.5" text-anchor="middle">Itanagar</text>
+
+      <circle cx="235" cy="190" r="7" fill="rgba(245,158,11,0.25)" stroke="#f59e0b" stroke-width="2" />
+      <text x="242" y="210" fill="#fde68a" font-family="monospace" font-size="9.5" text-anchor="middle">Imphal</text>
+
+      <rect x="16" y="266" width="348" height="38" rx="8" fill="#121829" stroke="#25324c" stroke-width="1" />
+      <circle cx="32" cy="285" r="4.5" fill="#10b981" />
+      <text x="44" y="289" fill="#e2e8f0" font-family="monospace" font-size="10">Optimal Route NH-27 Clear • Accessibility: 91/100</text>
+    </g>
+
+    <g transform="translate(416, 62)">
+      <rect width="122" height="72" rx="10" fill="#121829" stroke="#1e293b" stroke-width="1" />
+      <text x="14" y="24" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9.5">ACTIVE HUBS</text>
+      <text x="14" y="54" fill="#10b981" font-family="system-ui, sans-serif" font-size="22" font-weight="800">28</text>
+
+      <g transform="translate(132, 0)">
+        <rect width="122" height="72" rx="10" fill="#121829" stroke="#1e293b" stroke-width="1" />
+        <text x="14" y="24" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9.5">RISK ALERTS</text>
+        <text x="14" y="54" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="22" font-weight="800">03</text>
+      </g>
+
+      <g transform="translate(0, 86)">
+        <rect width="254" height="128" rx="10" fill="#121829" stroke="#1e293b" stroke-width="1" />
+        <text x="14" y="22" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10" font-weight="700">THROUGHPUT &amp; ACCESSIBILITY</text>
+        <polyline points="20,98 62,82 104,88 146,56 188,62 232,38" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" />
+        <polyline points="20,104 62,96 104,78 146,84 188,70 232,58" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4 3" />
+      </g>
+
+      <g transform="translate(0, 228)">
+        <rect width="254" height="92" rx="10" fill="#121829" stroke="#2563eb" stroke-width="1" />
+        <text x="14" y="22" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="10" font-weight="700">NER-LINK AI COPILOT</text>
+        <text x="14" y="44" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="10">Rerouting supply convoy via Silchar</text>
+        <text x="14" y="60" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">reduces transit delay by 2h 15m.</text>
+        <rect x="14" y="70" width="90" height="14" rx="4" fill="rgba(16,185,129,0.2)" />
+        <text x="59" y="80" fill="#34d399" font-family="monospace" font-size="8.5" text-anchor="middle">SIMULATION OK</text>
+      </g>
+    </g>
+  </g>
+</svg>
